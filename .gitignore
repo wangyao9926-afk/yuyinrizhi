@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+.playwright-cli/
+output/
+.codex-backups/
+.agents/
+.codex-serve-dist.mjs
+.vite-*.log
+*.local
+*.log
+.DS_Store
+Thumbs.db
